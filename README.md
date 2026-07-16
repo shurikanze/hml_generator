@@ -10,6 +10,7 @@
 
 - [Возможности](#возможности)
 - [Структура проекта](#структура-проекта)
+- [Форматы файлов](#Форматы файлов)
 - [Установка и запуск](#установка-и-запуск)
 - [Результат работы](#результат-работы)
 - [Лицензия](#лицензия)
@@ -53,6 +54,30 @@
 ├── main.py # Основная программа-генератор
 
 └── README.md # Документация
+
+
+## Форматы файлов
+
+### data/company_info.txt
+Файл с информацией об организации в формате Ключ: Значение:
+
+Полное наименование: Акционерное общество «Сеть Дата-Центров «Селектел»
+Сокращенное наименование: АО «Сеть Дата-Центров «Селектел» (бренд Selectel)
+Организационно-правовая форма: Акционерное общество
+Основные виды деятельности: Облачные сервисы (IaaS), выделенные серверы, услуги дата-центров, сетевые сервисы
+Территориальное размещение: Головной офис: г. Санкт-Петербург, ул. Цветочная, д. 21
+Краткое описание: Selectel — ведущий российский провайдер IT-инфраструктуры.
+
+### fonts/fonts_list.txt
+Файл со списком шрифтов в формате Название|URL_подключения:
+
+Manrope|https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap
+Roboto|https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap
+Montserrat|https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap
+Open Sans|https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&display=swap
+Lato|https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap
+Inter|https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap
+
 
 ## Установка и запуск
 
